@@ -1,6 +1,6 @@
 ---
 title: "LINUX BACKDOOR"
-date: 2024-01-01
+date: 2026-08-01
 tags: ["Linux", "Backdoor"]
 author: "Fernandez"
 summary: "Click to read the full walkthrough."
